@@ -1,0 +1,25 @@
+name = "cf-ai-intelligent-task-assistant"
+main = "src/index.js"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+[env.production]
+name = "cf-ai-intelligent-task-assistant"
+
+[[durable_objects.bindings]]
+name = "TASK_ASSISTANT_AGENT"
+class_name = "TaskAssistantAgent"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["TaskAssistantAgent"]
+
+[ai]
+binding = "AI"
+
+# workflows = [
+#   { binding = "TASK_WORKFLOW", class_name = "TaskWorkflow" }
+# ]
+
+[vars]
+ENVIRONMENT = "development"

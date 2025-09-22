@@ -1,0 +1,21 @@
+{
+  "name": "cf_ai_intelligent_task_assistant",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev --local",
+    "deploy": "wrangler deploy",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "format": "prettier --write src/**/*.js",
+    "lint": "eslint src/**/*.js"
+  },
+  "keywords": ["ai", "task-management", "cloudflare", "agents", "productivity"],
+  "author": "",
+  "license": "MIT",
+  "description": "An AI-powered task management assistant built on Cloudflare's Agents platform using Llama 3.3, featuring real-time chat, intelligent task coordination, and productivity insights.",
+  "dependencies": {
+    "@cloudflare/workers-types": "^4.20250922.0",
+    "agents": "^0.1.6",
+    "wrangler": "^4.38.0"
+  }
+}
